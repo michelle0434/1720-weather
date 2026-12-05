@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Park Weather | National Park Weather</title>
+  <meta name="description" content="Today's weather for four national parks I love.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/1720-weather/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/1720-weather/favicon.svg">
+  <link rel="shortcut icon" href="/1720-weather/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/1720-weather/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="NP Weather">
+  <link rel="manifest" href="/1720-weather/site.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Park Weather | National Park Weather">
+  <meta property="og:description" content="Today's weather for four national parks I love.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://michelle0434.github.io/1720-weather/">
+  <meta property="og:image" content="https://michelle0434.github.io/1720-weather/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="National Park Weather">
+  <meta property="og:logo" content="https://michelle0434.github.io/1720-weather/images/logo.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Style sheets -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <!-- Scripts (modules load deferred on their own) -->
+  <script src="scripts/year.js" defer></script>
+  <script src="scripts/getweather.js" type="module"></script>
+</head>
+
+<body>
+  <!-- Header (no hamburger, the park buttons are the nav at the bottom) -->
+  <header>
+    <img src="images/logo.svg" alt="National Park Weather logo" width="40" height="40">
+    <span>National Park Weather</span>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <p class="weather-for">Weather for</p>
+    <h1 id="park-name">Zion</h1>
+    <p class="np">National Park</p>
+
+    <p class="label">Current Temperature</p>
+    <p id="current-temp" class="temp"></p>
+
+    <!-- The weather report (built by weather.mjs) -->
+    <div id="weather" class="weather"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <section class="social">
+      <a href="https://www.linkedin.com/in/michelle-gtz/" target="_blank"><img src="images/icon-linkedin.svg" alt="LinkedIn" width="16" height="16"></a>
+      <a href="https://github.com/michelle0434" target="_blank"><img src="images/icon-github.svg" alt="GitHub" width="16" height="16"></a>
+      <a href="https://www.instagram.com/ovo.michellee/" target="_blank"><img src="images/icon-instagram.svg" alt="Instagram" width="16" height="16"></a>
+      <a href="https://pin.it/4OEB1KKZY" target="_blank"><img src="images/icon-pinterest.svg" alt="Pinterest" width="16" height="16"></a>
+    </section>
+    <p>&copy; <span id="currentyear"></span> Michelle Gutierrez | Utah Valley University</p>
+  </footer>
+
+  <!-- Park buttons (stuck to the bottom of the screen) -->
+  <nav>
+    <button id="zion">Zion<span>National Park</span></button>
+    <button id="arches">Arches<span>National Park</span></button>
+    <button id="bryce">Bryce Canyon<span>National Park</span></button>
+    <button id="yosemite">Yosemite<span>National Park</span></button>
+  </nav>
+</body>
+
+</html>

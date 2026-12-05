@@ -1,0 +1,20 @@
+@media screen and (min-width: 40rem) {
+
+  /* ==========================================
+     Park buttons in one row
+     ========================================== */
+  nav {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  footer {
+    padding-bottom: 4.5rem;
+  }
+
+  /* ==========================================
+     Bigger temperature
+     ========================================== */
+  .temp {
+    font-size: 6rem;
+  }
+}

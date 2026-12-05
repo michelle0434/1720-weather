@@ -1,0 +1,228 @@
+/* ==========================================
+   Color scheme
+   ========================================== */
+:root {
+  --color-primary: #f194b8;
+  --color-secondary: #00b4c5;
+  --color-gray-05: lab(98% 0 0);
+  --color-gray-10: lab(96% 0 0);
+  --color-gray-20: lab(91% 0 0);
+  --color-gray-30: lab(84% 0 0);
+  --color-gray-40: lab(64% 0 0);
+  --color-gray-50: lab(46% 0 0);
+  --color-gray-60: lab(32% 0 0);
+  --color-gray-70: lab(25% 0 0);
+  --color-gray-80: lab(15% 0 0);
+  --color-gray-90: lab(9% 0 0);
+  --color-gray-95: lab(4% 0 0);
+}
+
+/* ==========================================
+   Border box
+   ========================================== */
+* {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   Body with the park photo (weather.mjs sets the image)
+   ========================================== */
+body {
+  font-family: "Agrave Pro", sans-serif;
+  color: var(--color-gray-90);
+  min-height: 100vh;
+  background-color: var(--color-gray-30);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: background-image 0.5s ease;
+}
+
+/* ==========================================
+   Header
+   ========================================== */
+header {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: center;
+  column-gap: 8px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+header img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+header span {
+  font-size: 1.4rem;
+}
+
+/* ==========================================
+   Park name and temperature
+   ========================================== */
+main {
+  margin: 10px;
+  text-align: center;
+}
+
+.weather-for,
+.np,
+.label {
+  margin: 0;
+  font-weight: 700;
+}
+
+.weather-for {
+  margin-top: 1rem;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: var(--color-primary);
+}
+
+.label {
+  margin-top: 1.2rem;
+  color: var(--color-secondary);
+}
+
+.temp {
+  margin: 0;
+  font-size: 5rem;
+  line-height: 1.1;
+}
+
+/* Dark see-through background so the text reads over the photo */
+.weather-for,
+.np,
+h1,
+.label,
+.temp {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 0.5rem;
+  border-radius: 6px;
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+h1 {
+  color: var(--color-primary);
+}
+
+.label {
+  color: var(--color-secondary);
+}
+
+/* ==========================================
+   Weather report
+   ========================================== */
+.weather {
+  max-width: 30rem;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 12px;
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.55);
+
+  & img {
+    display: block;
+    margin: 0 auto;
+  }
+
+  & p {
+    margin: 0.4rem 0;
+  }
+
+  & .description {
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: capitalize;
+  }
+}
+
+/* ==========================================
+   Park buttons stuck to the bottom
+   ========================================== */
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  background-color: var(--color-secondary);
+
+  & button {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: var(--color-gray-95);
+    cursor: pointer;
+  }
+
+  & span {
+    display: block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+  }
+
+  & button:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+
+  /* Wayfinding: the park on the screen */
+  & button.active {
+    background-color: var(--color-primary);
+  }
+}
+
+/* ==========================================
+   Social media icons
+   ========================================== */
+.social {
+  display: flex;
+  justify-content: center;
+  column-gap: 8px;
+
+  & img {
+    display: block;
+    width: 22px;
+    height: 22px;
+  }
+
+  & a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+/* ==========================================
+   Footer (extra space at the bottom for the park buttons)
+   ========================================== */
+footer {
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 1rem 0 7rem;
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.75rem;
+}
